@@ -1,25 +1,25 @@
 Welcome to the LuaViewSDK wiki!
 
-# 介绍
-## 为什么会有 LuaViewSDK 
+# 1. 介绍
+## 1.1 为什么会有 LuaViewSDK 
 
-# 入门
-## 新手入门 - iOS
-## 新手入门 - Android
-## LuaView Todo
-## 如何获得帮助
+# 2. 入门
+## 2.1 新手入门 - iOS
+## 2.2 新手入门 - Android
+## 2.3 LuaView Todo
+## 2.4 如何获得帮助
 
-# 文档
-## Lua 全部 API
+# 3. 文档
+## 3.1 Lua 全部 API
 
-# 示例
-## LuaWorld - API Demo
+# 4. 示例
+## 4.1 LuaWorld - API Demo
 
-# 扩展 LuaView 的功能
+# 5. 扩展 LuaView 的功能
 
-# 已知问题
+# 6. 已知问题
 
-# 如何参与到 LuaView 开发
+# 7. 如何参与到 LuaView 开发
 
-# License
+# 8. License
 
